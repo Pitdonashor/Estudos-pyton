@@ -1,0 +1,8 @@
+x = int(input())
+y = int(input())
+x = x % y #→ 10 % 3 = 1 (porque 3 cabe 3 vezes em 10, resto 1) → x = 1
+x = x % y # → 1 % 3 = 1 (porque 1 < 3, então resto é 1) → x = 1
+y = y % x #→ 3 % 1 = 0 (porque 1 cabe exatamente 3 vezes em 3, resto 0) → y = 0
+print(y)
+
+
